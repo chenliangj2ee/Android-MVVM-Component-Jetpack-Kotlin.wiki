@@ -18,7 +18,7 @@ class DialogDemo : MyBaseDialog<DialogLayoutBinding>() {
 指定dialog是否启用弹出动画：当为Gravity.BOTTOM位置时，从下到上动画：其他，默认，放大透明度动画；
 * **myDialogAnimationTime ：**
 指定dialog动画时长，默认400毫秒
-# 三、泛型DialogLayoutBinding
+# 三、泛型DialogLayoutBinding指定dialog布局
 * **DialogLayoutBinding：**
 为Dialog绑定一个布局layout，Dialog会自动解析到所对应的layout布局id，同时，创建一个名为mBinding的实例；
  
