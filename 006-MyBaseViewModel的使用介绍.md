@@ -1,4 +1,4 @@
-# 自定义ViewModel继承MyBaseViewModel
+# 一、自定义ViewModel继承MyBaseViewModel
 ```
 class AccountViewModel : MyBaseViewModel() {
     fun login(account: String, pass: String) = go { API.login(account, pass) }
@@ -7,7 +7,7 @@ class AccountViewModel : MyBaseViewModel() {
 ```
 不需要再自定义ViewModel中再次声明MutableLiveData<*>数据类型来处理数据了
 
-# 为接口定义扩展属性
+# 二、为接口定义扩展属性
 ```
 var Any.API: ApiService
     set(value) {}
@@ -26,7 +26,7 @@ object MyApiFactory {
 ```
 则可以直接通过API.XXX的形式来调用retrofit2声明的接口了
 
-# 自定义ViewModel调用接口的统一形式：
+# 三、自定义ViewModel调用接口的统一形式：
 ```
  fun AAA(value1: String, value2: String) = go { API.AAA(value1, value2) }
  fun BBB(value1: String, value2: String) = go { API.BBB(value1, value2) }
@@ -35,7 +35,7 @@ object MyApiFactory {
 ```
 go { }是对网络层的一种封装，里面使用协程来访问网络；
 
-# 自定义ViewModel的使用，以登录为例：
+# 四、自定义ViewModel的使用，以登录为例：
 ```
        //登录接口
         mViewModel.login(user.name, user.password).obs(this@LoginActivity) {
@@ -47,3 +47,6 @@ go { }是对网络层的一种封装，里面使用协程来访问网络；
   it.c { }:存在缓存数据，会调用该方法快，it为data数据
   it.y { }:接口返回成功，会调用该方法快，it为data数据
   it.n { }:接口返回失败，会调用该方法快，it为String类型数据，通常拿来toast提示给用户，可以在接口声明时，指定myFailToast=true来统一提示用户，则这个地方可以生了不写
+
+# 五、关于网络层的介绍，可查看一下链接介绍：
+[https://github.com/chenliangj2ee/MyRetrofitGo](https://github.com/chenliangj2ee/MyRetrofitGo)
