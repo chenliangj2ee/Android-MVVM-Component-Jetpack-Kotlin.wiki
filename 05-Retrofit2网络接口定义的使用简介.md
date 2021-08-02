@@ -19,14 +19,14 @@
 typealias Data<T> = Call<BaseResponse<T>>
 typealias Datas<T> = Call<BaseResponse<ArrayList<T>>>
 interface ApiService {
-    @MyRetrofitGo(myTag = "登录", myLoading = true,myFailToast = true)
+    @MyRetrofitGo(myTag = "登录", myLoading = true,myFailToast = true，myCache =true，myHasCacheLoading=false)
     @POST("home/login")
     fun login(
         @Query("account") account: String,
         @Query("password") password: String
     ): Data<BeanUser>
 
-    @MyRetrofitGo(myTag = "获取订单", myLoading = true,myFailToast = true)
+   @MyRetrofitGo(myTag = "获取订单", myLoading = true,myFailToast = true，myCache =true，myHasCacheLoading=false)
     @POST("home/register")
     fun getOrders(
         @Query("account") account: String
@@ -41,7 +41,7 @@ interface ApiService {
 * **myLoading ：**
 发起网络请求时，是否全局弹出一个【正在加载...】的弹框，默认为false，不显示
 * **myFailToast ：**
-当网络请求失败后，是否自动弹toast显示message信息；默认false，不显示
+当网络请求失败后，是否自动弹toast显示message信息；默认false，不显示；省的还得自己在失败的时候再写一个toast显示message
 * **myCache ：**
 是否启用缓存，默认为false
 * **myHasCacheLoading：**
