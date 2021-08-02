@@ -10,6 +10,7 @@ class MyFragment : MyBaseFragment<AccountFgMyBinding, DefaultViewModel>() {
 
     override fun initOnCreateView() {
         //该方法在Activity的OnCreate中调用
+        //可以通过mRootView拿到当前fragment对应的跟layout
     }
 }
 ```
