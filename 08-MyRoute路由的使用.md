@@ -7,7 +7,7 @@ goto("/app/login")
 //去注册、有参数  
 goto("/app/register","phone","13090909898")
 
-//去订单详情页，传递Module 
+//去订单详情页，传递Model
 goto("/app/orderInfo","order",order)
 
 //传递更多参数
