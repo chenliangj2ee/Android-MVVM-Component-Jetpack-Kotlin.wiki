@@ -41,5 +41,5 @@ class MainActivity : MyBaseActivity<ActivityMainBinding, DefaultViewModel>() {
 
 # 五、延迟操作postDelayed方法
 当需要做延迟任务时，可直接调用postDelayed(2000){  log("延迟2秒打印log")  }
-# 六、Fragment添加到当前Activity布局中
-直接调用replace(R.id.content,fragment)
+# 六、Fragment添加到当前Activity布局中，并且向fragment传递参数
+直接调用replace(R.id.content,goto("app/testFragment","value","12"))
