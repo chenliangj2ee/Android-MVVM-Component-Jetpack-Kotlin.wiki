@@ -47,6 +47,7 @@ interface ApiService {
 * **myHasCacheLoading：**
  缓存数据存在的情况下，是否还显示loading弹框
 * **myTag ：使用效果**
+
 ![https://img-blog.csdnimg.cn/img_convert/1c736b49ee610ef002cd7784eb3b8167.gif](https://img-blog.csdnimg.cn/img_convert/1c736b49ee610ef002cd7784eb3b8167.gif)
 
 # 三、当data为对象数据时，数据接收的声明：
